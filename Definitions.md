@@ -13,9 +13,9 @@
 * meta
 * if / not
 * switch
-* * stop
-* * error
-* * default
+  * stop
+  * error
+  * default
 * doFor
 * doWhile
 * print
